@@ -1,5 +1,8 @@
 🤖 Agentic Personal AI Assistant (n8n + OpenAI)
 
+
+![Main Workflow](assets/main-workflow.png)
+
 An advanced multi-agent personal AI assistant built using n8n that integrates OpenAI, Gmail, Google Sheets, Google Calendar, and Telegram.
 
 This system is designed using a modular agent architecture where a main AI assistant intelligently routes user requests to specialized sub-agents for email handling and calendar management.
@@ -38,9 +41,6 @@ The system follows a multi-agent orchestration model:
    - Automatically assumes 60-minute duration if not specified
 
 ---
-
-### Main Workflow
-![Main Workflow](assets/main-workflow.png)
 
 
 
