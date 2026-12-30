@@ -39,6 +39,11 @@ The system follows a multi-agent orchestration model:
 
 ---
 
+### Main Workflow
+![Main Workflow](assets/main-workflow.png)
+
+
+
 🛠 Tech Stack
 
 - n8n (Workflow Automation)
