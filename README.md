@@ -35,10 +35,14 @@ The system follows a multi-agent orchestration model:
    - Integrates with Gmail API
    - Fetches contact details from Google Sheets before sending
 
+   ![Email Agent](assets/email-agent.png)
+
 3. Calendar Agent
    - Handles event scheduling and retrieval
    - Integrates with Google Calendar API
    - Automatically assumes 60-minute duration if not specified
+
+   ![Calendar Agent](assets/calendar-agent.png)
 
 ---
 
